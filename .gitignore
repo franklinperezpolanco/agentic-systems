@@ -1,0 +1,48 @@
+# environment
+.env
+.env.local
+.env.production
+
+# configuración personal
+config.py
+
+# datos financieros personales
+finances.csv
+
+# python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# entorno virtual
+.venv/
+venv/
+env/
+ENV/
+
+# archivos temporales
+tmp*/
+temp*/
+*.tmp
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# streamlit
+.streamlit/secrets.toml
+
+# logs
+*.log
