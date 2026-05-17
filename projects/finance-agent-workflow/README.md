@@ -65,8 +65,8 @@ guardándolas en un archivo CSV personal.
 
 ### 1. Clona el repositorio
 ```bash
-git clone https://github.com/tu-usuario/agentic-blueprints.git
-cd agentic-blueprints/projects/finance-agent
+git clone https://github.com/franklinperezpolanco/agentic-systems.git
+cd agentic-systems/projects/finance-agent-workflow
 ```
 
 ### 2. Crea el entorno virtual e instala dependencias
@@ -92,7 +92,7 @@ Edita `config.py` con tus cuentas reales y reglas de transferencia.
 
 ### 5. Corre la aplicación
 ```bash
-streamlit run app.py
+streamlit run projects/finance-agent-workflow/app.py
 ```
 
 ## Configuración de cuentas
